@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Global1</string>
+    <string name="Nombre_Producto">Nombre Producto</string>
+    <string name="Categoria">Categria</string>
+    <string name="Guardar">Guardar</string>
+    <string name="Listar">Listar</string>
+    <string name="Añadir_Producto">Añadir producto</string>
+    <string name="MENU_OPC_VOLVER">Volver</string>
+
+</resources>
